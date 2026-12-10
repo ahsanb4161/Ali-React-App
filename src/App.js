@@ -1,6 +1,8 @@
 import Player from "./components/Player"
 import './App.css';
 import { useEffect, useState } from "react";
+import Usman from "./components/Usman";
+
 
 function App() {
 
@@ -47,7 +49,7 @@ function App() {
     nextSongIndex = {nextSongIndex}
     songs = {songs}
     />
-
+   <Usman />
     </div>
   );
 }
